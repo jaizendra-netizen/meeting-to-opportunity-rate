@@ -1,0 +1,10 @@
+{
+  "name": "meeting-to-opportunity-rate",
+  "description": "Go command line tool and library: meeting-to-opportunity rate per lead source with a 95% Wilson range.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
